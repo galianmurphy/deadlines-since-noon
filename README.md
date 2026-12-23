@@ -4,4 +4,4 @@
 
 # Deadlines Since Noon
 
-`main.ts` writes one empty-mug text line. MIT.
+`main.ts` writes the empty mug's 3 p.m. text. MIT.
